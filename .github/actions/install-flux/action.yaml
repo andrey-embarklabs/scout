@@ -11,8 +11,8 @@ runs:
     - name: Install flux
       shell: bash # default shell is `bash -e` (no pipefail); be explicit
       env:
-        FLUX_VERSION: '2.10.0'
-        FLUX_SHA256: '208dd7012c04fedeed5b2d0b6e63df3b15b1c34a381527811685c098bc9f8659'
+        FLUX_VERSION: '2.10.2'
+        FLUX_SHA256: 'bb8d4e122bbd22224ecbbd519e0ef65d74e2468410f4293ad56926d1db769544'
       # Bump the version and its checksum together (from the release's checksums.txt).
       run: |
         set -euo pipefail

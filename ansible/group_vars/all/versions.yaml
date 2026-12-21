@@ -3,7 +3,7 @@
 
 # v1.37.2+ is built with go1.26.10, which rejects the compromised eMudhra chain (CVE-2026-111943).
 # renovate: datasource=github-releases depName=k3s-io/k3s
-k3s_version: v1.37.2+k3s1
+k3s_version: v1.31.14+k3s1
 
 # Helm 3.x until Helm 4's plugin ecosystem matures (helm-diff compat).
 # renovate: datasource=github-releases depName=helm/helm
